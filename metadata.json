@@ -1,0 +1,5 @@
+{
+  "name": "PATOOESTE",
+  "description": "An inventory management application that allows users to easily search for and register new products. The app starts with a simple home screen providing direct access to these two core functionalities.",
+  "requestFramePermissions": []
+}
